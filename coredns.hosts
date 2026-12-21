@@ -9,4 +9,4 @@ k edit cm -n kube-system coredns
         }
         prometheus :9153
 
-        k rollout restart deploy -n kube-system coredns
+k rollout restart deploy -n kube-system coredns

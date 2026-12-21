@@ -8,3 +8,5 @@ k edit cm -n kube-system coredns
            fallthrough
         }
         prometheus :9153
+
+        k rollout restart deploy -n kube-system coredns
